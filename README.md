@@ -11,6 +11,8 @@
 ![jQuery](https://img.shields.io/badge/jQuery-3.6-6d28d9?logo=jquery&logoColor=white)
 ![Status](https://img.shields.io/badge/status-conclu%C3%ADdo%20(acad%C3%AAmico)-4ade80)
 
+**[▶ Ver demo ao vivo](https://hzzz300.github.io/AtividadeSenai/)**
+
 </div>
 
 ---
@@ -56,7 +58,9 @@ AtividadeSenai/
 
 ## 🚀 Como rodar
 
-Não precisa instalar nada: é HTML estático.
+**Online:** https://hzzz300.github.io/AtividadeSenai/ (GitHub Pages).
+
+Localmente não precisa instalar nada: é HTML estático.
 
 ```bash
 git clone https://github.com/Hzzz300/AtividadeSenai.git
@@ -88,7 +92,8 @@ Revisão rápida feita ao organizar o portfólio, sem mudar o projeto original:
 
 - corrigido o erro de digitação `bahavior` → `behavior`, que impedia a rolagem suave do "Voltar ao topo";
 - textos corrigidos ("Desenvolvido", "Promoções") e `alt` no logo;
-- adicionados os prints e este README.
+- adicionados os prints e este README;
+- publicado no GitHub Pages como demo ao vivo.
 
 ## 🔗 Repositórios relacionados
 
