@@ -5,7 +5,7 @@ function topo(){
         {
             top:0,
             left:0,
-            bahavior:'smooth'
+            behavior:'smooth'
         })
 } 
 
